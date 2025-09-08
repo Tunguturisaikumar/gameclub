@@ -1,0 +1,83 @@
+{
+  "configVersion": 1,
+  "timestamp": 1757345383821,
+  "index": "https://Tunguturisaikumar.github.io/gameclub/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "https://Tunguturisaikumar.github.io/gameclub/favicon.ico",
+        "https://Tunguturisaikumar.github.io/gameclub/index.html",
+        "https://Tunguturisaikumar.github.io/gameclub/main.b6699d0bbb9a664a.js",
+        "https://Tunguturisaikumar.github.io/gameclub/manifest.webmanifest",
+        "https://Tunguturisaikumar.github.io/gameclub/polyfills.e438a942ac73138d.js",
+        "https://Tunguturisaikumar.github.io/gameclub/runtime.d9d7e795a4da934a.js",
+        "https://Tunguturisaikumar.github.io/gameclub/styles.ef46db3751d8e999.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "https://Tunguturisaikumar.github.io/gameclub/assets/gameclub.png",
+        "https://Tunguturisaikumar.github.io/gameclub/assets/icons/icon-128x128.png",
+        "https://Tunguturisaikumar.github.io/gameclub/assets/icons/icon-144x144.png",
+        "https://Tunguturisaikumar.github.io/gameclub/assets/icons/icon-152x152.png",
+        "https://Tunguturisaikumar.github.io/gameclub/assets/icons/icon-192x192.png",
+        "https://Tunguturisaikumar.github.io/gameclub/assets/icons/icon-384x384.png",
+        "https://Tunguturisaikumar.github.io/gameclub/assets/icons/icon-512x512.png",
+        "https://Tunguturisaikumar.github.io/gameclub/assets/icons/icon-72x72.png",
+        "https://Tunguturisaikumar.github.io/gameclub/assets/icons/icon-96x96.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "https://Tunguturisaikumar.github.io/gameclub/assets/gameclub.png": "cc5cbe43158adfa4093c6fe346df0645f2bcff62",
+    "https://Tunguturisaikumar.github.io/gameclub/assets/icons/icon-128x128.png": "b1f06c7d714abb4a0cc4d1f7c954feb26826e4c4",
+    "https://Tunguturisaikumar.github.io/gameclub/assets/icons/icon-144x144.png": "96a0d629765c1bc85d9263c6bc83094ca776d267",
+    "https://Tunguturisaikumar.github.io/gameclub/assets/icons/icon-152x152.png": "b1fbbee3902eb96a7658e3bb006f31f78ca5a44c",
+    "https://Tunguturisaikumar.github.io/gameclub/assets/icons/icon-192x192.png": "e4211163bf0911688fbfb80278d8ff4d2f77691d",
+    "https://Tunguturisaikumar.github.io/gameclub/assets/icons/icon-384x384.png": "329749cd6393768d3131ed6304c136b1ca05f2fd",
+    "https://Tunguturisaikumar.github.io/gameclub/assets/icons/icon-512x512.png": "559d9c4318b45a1f2b10596bbb4c960fe521dbcc",
+    "https://Tunguturisaikumar.github.io/gameclub/assets/icons/icon-72x72.png": "279825a1ac4377032ae996a1832c641e33ccf1b6",
+    "https://Tunguturisaikumar.github.io/gameclub/assets/icons/icon-96x96.png": "592885efcbfee27e5e20be4fa3043589390d2740",
+    "https://Tunguturisaikumar.github.io/gameclub/favicon.ico": "1524edd582add87b9a0256612ced2451b4d9aa1d",
+    "https://Tunguturisaikumar.github.io/gameclub/index.html": "27c3905cea2321585cf2abf5ac1dc4a30d284a36",
+    "https://Tunguturisaikumar.github.io/gameclub/main.b6699d0bbb9a664a.js": "4caeb6b0646410eee45a86167c916842f9a72ab5",
+    "https://Tunguturisaikumar.github.io/gameclub/manifest.webmanifest": "b0f59711a8a90b6e0203a8b819295bc325ef10f8",
+    "https://Tunguturisaikumar.github.io/gameclub/polyfills.e438a942ac73138d.js": "17cef9200a6580a387c416114c0442a4cc4de828",
+    "https://Tunguturisaikumar.github.io/gameclub/runtime.d9d7e795a4da934a.js": "7b78dec4fce8923669736cab352596108f9e83a4",
+    "https://Tunguturisaikumar.github.io/gameclub/styles.ef46db3751d8e999.css": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
